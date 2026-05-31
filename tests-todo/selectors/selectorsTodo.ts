@@ -1,0 +1,23 @@
+export const selectorsTodo = {
+  url: 'https://demo.playwright.dev/todomvc/#/',
+  headers: 'todos',
+  textboxInput: 'What needs to be done?',
+  createdLink: 'Remo H. Jansen',
+  pathTodo: 'TodoMVC',
+  textLabel: 'Double-click to edit a todo',
+  newTodo: '.new-todo',
+  allLink: 'All',
+  activeLink: 'Active',
+  completedLink: 'Completed',
+  enterTab: 'Enter',
+  deleteTask: '.destroy',
+  ulTodoList: '.todo-list',
+  listTasks: '.todo-list li',
+  checkboxList: 'Toggle Todo',
+  countTodo: '.todo-count',
+  clearCompleted: 'Clear completed',
+  editTasks: 'Edit',
+  toggleAll: 'Mark all as complete',
+  completedClass: '.completed',
+  footerItems: '.footer'
+}
